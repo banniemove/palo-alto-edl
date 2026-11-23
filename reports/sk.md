@@ -1,6 +1,6 @@
 # Controlerapport SK
 
-Gegenereerd: 2026-11-16 11:42 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 64 prefixes (54 IPv4, 10 IPv6).
+Gegenereerd: 2026-11-23 13:01 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 64 prefixes (54 IPv4, 10 IPv6).
 
 | AS | Houder (RIPE) | IPv4 | IPv6 | Buiten land (GeoLite) |
 |---|---|---|---|---|

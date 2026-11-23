@@ -1,6 +1,6 @@
 # Controlerapport HU
 
-Gegenereerd: 2026-11-16 11:37 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 322 prefixes (301 IPv4, 21 IPv6).
+Gegenereerd: 2026-11-23 12:56 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 322 prefixes (301 IPv4, 21 IPv6).
 
 | AS | Houder (RIPE) | IPv4 | IPv6 | Buiten land (GeoLite) |
 |---|---|---|---|---|

@@ -1,18 +1,18 @@
 # Controlerapport NL
 
-Gegenereerd: 2026-11-16 11:40 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 1321 prefixes (1145 IPv4, 176 IPv6).
+Gegenereerd: 2026-11-23 12:58 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 1325 prefixes (1150 IPv4, 175 IPv6).
 
 | AS | Houder (RIPE) | IPv4 | IPv6 | Buiten land (GeoLite) |
 |---|---|---|---|---|
-| AS1136 | KPN KPN B.V. | 422 | 15 | 13 |
+| AS1136 | KPN KPN B.V. | 420 | 15 | 13 |
 | AS8737 | PT KPN B.V. | 6 | 0 | 0 |
 | AS33915 | TNF-AS Vodafone Libertel B.V. | 344 | 31 | 0 |
-| AS50266 | Odido Odido Netherlands B.V. | 44 | 1 | 0 |
+| AS50266 | Odido Odido Netherlands B.V. | 45 | 1 | 0 |
 | AS13127 | Odido Odido Netherlands B.V. | 23 | 11 | 0 |
-| AS31615 | Odido Odido Netherlands B.V. | 14 | 0 | 0 |
-| AS15435 | KABELFOON DELTA Fiber Nederland B.V. | 17 | 8 | 0 |
+| AS31615 | Odido Odido Netherlands B.V. | 16 | 0 | 0 |
+| AS15435 | KABELFOON DELTA Fiber Nederland B.V. | 20 | 8 | 0 |
 | AS30925 | SPEEDXS-AS DELTA Fiber Nederland B.V. | 12 | 1 | 0 |
-| AS39686 | AS-EUROFIBER Eurofiber Nederland BV | 77 | 21 | 20 |
+| AS39686 | AS-EUROFIBER Eurofiber Nederland BV | 77 | 20 | 20 |
 | AS12414 | NL-SOLCON Solcon Internetdiensten B.V. | 18 | 2 | 0 |
 | AS43995 | NL-KABELTEX Netwerk Exploitatiemaatschappij B.V. | 17 | 2 | 0 |
 | AS202606 | FIBERNOORD-ASN Fiber Noord BV | 1 | 0 | 0 |
