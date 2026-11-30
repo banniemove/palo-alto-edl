@@ -1,9 +1,9 @@
 # Controlerapport FI
 
-Gegenereerd: 2026-11-23 12:55 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 364 prefixes (340 IPv4, 24 IPv6).
+Gegenereerd: 2026-11-30 13:50 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 364 prefixes (340 IPv4, 24 IPv6).
 
 | AS | Houder (RIPE) | IPv4 | IPv6 | Buiten land (GeoLite) |
 |---|---|---|---|---|
 | AS719 | ELISA-AS Elisa Oyj | 146 | 5 | 0 |
 | AS1759 | TSF-IP-Core Telia Finland Oyj | 118 | 12 | 0 |
-| AS16086 | DNA DNA Oyj | 78 | 7 | 1 |
+| AS16086 | DNA DNA Oyj | 78 | 7 | 0 |

@@ -1,6 +1,6 @@
 # Controlerapport EE
 
-Gegenereerd: 2026-11-23 12:54 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 58 prefixes (52 IPv4, 6 IPv6).
+Gegenereerd: 2026-11-30 13:50 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 58 prefixes (52 IPv4, 6 IPv6).
 
 | AS | Houder (RIPE) | IPv4 | IPv6 | Buiten land (GeoLite) |
 |---|---|---|---|---|

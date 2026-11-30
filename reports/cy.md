@@ -1,6 +1,6 @@
 # Controlerapport CY
 
-Gegenereerd: 2026-11-23 12:53 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 379 prefixes (354 IPv4, 25 IPv6).
+Gegenereerd: 2026-11-30 13:48 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 379 prefixes (354 IPv4, 25 IPv6).
 
 | AS | Houder (RIPE) | IPv4 | IPv6 | Buiten land (GeoLite) |
 |---|---|---|---|---|
