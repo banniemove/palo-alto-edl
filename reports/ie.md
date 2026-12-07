@@ -1,10 +1,10 @@
 # Controlerapport IE
 
-Gegenereerd: 2026-11-30 13:52 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 189 prefixes (183 IPv4, 6 IPv6).
+Gegenereerd: 2026-12-07 13:41 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 191 prefixes (185 IPv4, 6 IPv6).
 
 | AS | Houder (RIPE) | IPv4 | IPv6 | Buiten land (GeoLite) |
 |---|---|---|---|---|
 | AS5466 | EIRCOM Eircom Limited | 25 | 3 | 0 |
 | AS6830 (geo) | LibertyGlobal Liberty Global Europe Holding B.V. | 44 | 3 | 0 |
-| AS15502 | Vodafone-Ireland-ASN Vodafone Ireland Limited | 45 | 0 | 0 |
+| AS15502 | Vodafone-Ireland-ASN Vodafone Ireland Limited | 47 | 0 | 0 |
 | AS13280 | H3GIE Three Ireland (Hutchison) limited | 70 | 0 | 1 |
