@@ -1,10 +1,10 @@
 # Controlerapport IT
 
-Gegenereerd: 2026-12-14 19:31 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 1047 prefixes (1008 IPv4, 39 IPv6).
+Gegenereerd: 2026-12-21 10:52 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 1045 prefixes (1006 IPv4, 39 IPv6).
 
 | AS | Houder (RIPE) | IPv4 | IPv6 | Buiten land (GeoLite) |
 |---|---|---|---|---|
-| AS3269 | ASN-IBSNAZ Telecom Italia S.p.A. | 312 | 1 | 0 |
+| AS3269 | ASN-IBSNAZ Telecom Italia S.p.A. | 310 | 1 | 0 |
 | AS30722 | VODAFONE-IT-ASN Fastweb SpA | 284 | 3 | 0 |
 | AS12874 | FASTWEB Fastweb SpA | 111 | 18 | 0 |
 | AS1267 | ASN-WINDTRE WIND TRE S.P.A. | 223 | 2 | 0 |

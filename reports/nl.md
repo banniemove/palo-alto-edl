@@ -1,15 +1,15 @@
 # Controlerapport NL
 
-Gegenereerd: 2026-12-14 19:32 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 1322 prefixes (1147 IPv4, 175 IPv6).
+Gegenereerd: 2026-12-21 10:54 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 1327 prefixes (1152 IPv4, 175 IPv6).
 
 | AS | Houder (RIPE) | IPv4 | IPv6 | Buiten land (GeoLite) |
 |---|---|---|---|---|
 | AS1136 | KPN KPN B.V. | 421 | 15 | 5 |
 | AS8737 | PT KPN B.V. | 6 | 0 | 0 |
 | AS33915 | TNF-AS Vodafone Libertel B.V. | 344 | 31 | 0 |
-| AS50266 | Odido Odido Netherlands B.V. | 46 | 1 | 0 |
-| AS13127 | Odido Odido Netherlands B.V. | 23 | 11 | 0 |
-| AS31615 | Odido Odido Netherlands B.V. | 12 | 0 | 0 |
+| AS50266 | Odido Odido Netherlands B.V. | 50 | 1 | 0 |
+| AS13127 | Odido Odido Netherlands B.V. | 22 | 11 | 0 |
+| AS31615 | Odido Odido Netherlands B.V. | 13 | 0 | 0 |
 | AS15435 | KABELFOON DELTA Fiber Nederland B.V. | 18 | 8 | 0 |
 | AS30925 | SPEEDXS-AS DELTA Fiber Nederland B.V. | 12 | 1 | 0 |
 | AS39686 | AS-EUROFIBER Eurofiber Nederland BV | 77 | 20 | 20 |
@@ -21,7 +21,7 @@ Gegenereerd: 2026-12-14 19:32 UTC. Bron: RIPEstat. Totaal na uitsluitingen: 1322
 | AS39700 | signetbreedband Signet B.V. | 19 | 3 | 1 |
 | AS207375 | FIBO Fiber Operator B.V. | 51 | 3 | 0 |
 | AS28685 | ASN-ROUTIT Routit BV | 32 | 1 | 0 |
-| AS208864 | weserve Weserve B.V. | 28 | 2 | 0 |
+| AS208864 | weserve Weserve B.V. | 29 | 2 | 0 |
 | AS35467 | DDF-AS DDFR IT Infra & Security B.V. | 13 | 1 | 0 |
 | AS62105 | JONAZ Fiber Crew B.V. | 6 | 1 | 0 |
 
